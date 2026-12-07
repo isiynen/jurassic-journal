@@ -80,6 +80,7 @@ import kotlin.math.roundToInt
 
 private const val ENHANCEMENT_UNLOCK_LEVEL = 30
 private const val REACTIVE_MOVE_TIER = 5
+private const val ENHANCEMENTS_PER_ROW = 5
 
 // ── Screen ────────────────────────────────────────────────────────────────────
 
@@ -566,9 +567,14 @@ private fun StatsPanel(
                     }
                 }
                 Spacer(Modifier.height(8.dp))
-                Row(modifier = Modifier.fillMaxWidth()) {
-                    uiState.enhancementItems.forEach { item ->
-                        EnhancementItemBox(item, onToggleEnhancement, Modifier.weight(1f))
+                uiState.enhancementItems.chunked(ENHANCEMENTS_PER_ROW).forEachIndexed { index, row ->
+                    if (index > 0) Spacer(Modifier.height(8.dp))
+                    Row(modifier = Modifier.fillMaxWidth()) {
+                        row.forEach { item ->
+                            EnhancementItemBox(item, onToggleEnhancement, Modifier.weight(1f))
+                        }
+                        // Keeps boxes in a short row the same width as the row above.
+                        repeat(ENHANCEMENTS_PER_ROW - row.size) { Spacer(Modifier.weight(1f)) }
                     }
                 }
             }

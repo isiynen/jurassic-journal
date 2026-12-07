@@ -1501,6 +1501,70 @@
     ]
   },
   {
+    "id": 861,
+    "dinoSlug": "arctovasilas",
+    "tier": 6,
+    "name": "Enhanced Speed",
+    "description": "+2 Speed",
+    "type": "STAT_BONUS",
+    "statBonuses": [
+      {
+        "stat": "speed",
+        "value": 2.0,
+        "isPercentage": 0
+      }
+    ],
+    "moveUnlocks": []
+  },
+  {
+    "id": 862,
+    "dinoSlug": "arctovasilas",
+    "tier": 7,
+    "name": "Boost Capacity",
+    "description": "+2 Max Boosts",
+    "type": "STAT_BONUS",
+    "statBonuses": [
+      {
+        "stat": "max_boosts",
+        "value": 2.0,
+        "isPercentage": 0
+      }
+    ],
+    "moveUnlocks": []
+  },
+  {
+    "id": 863,
+    "dinoSlug": "arctovasilas",
+    "tier": 8,
+    "name": "Enhanced Damage",
+    "description": "+10% Damage",
+    "type": "STAT_BONUS",
+    "statBonuses": [
+      {
+        "stat": "attack",
+        "value": 10.0,
+        "isPercentage": 1
+      }
+    ],
+    "moveUnlocks": []
+  },
+  {
+    "id": 864,
+    "dinoSlug": "arctovasilas",
+    "tier": 9,
+    "name": "Enhanced Health",
+    "description": "+10% Health",
+    "type": "STAT_BONUS",
+    "statBonuses": [
+      {
+        "stat": "health",
+        "value": 10.0,
+        "isPercentage": 1
+      }
+    ],
+    "moveUnlocks": []
+  },
+  {
     "id": 96,
     "dinoSlug": "ardentismaxima",
     "tier": 1,
@@ -7029,6 +7093,70 @@
         "triggerType": "REACTIVE"
       }
     ]
+  },
+  {
+    "id": 865,
+    "dinoSlug": "mortem_rex",
+    "tier": 6,
+    "name": "Enhanced Speed",
+    "description": "+2 Speed",
+    "type": "STAT_BONUS",
+    "statBonuses": [
+      {
+        "stat": "speed",
+        "value": 2.0,
+        "isPercentage": 0
+      }
+    ],
+    "moveUnlocks": []
+  },
+  {
+    "id": 866,
+    "dinoSlug": "mortem_rex",
+    "tier": 7,
+    "name": "Boost Capacity",
+    "description": "+2 Max Boosts",
+    "type": "STAT_BONUS",
+    "statBonuses": [
+      {
+        "stat": "max_boosts",
+        "value": 2.0,
+        "isPercentage": 0
+      }
+    ],
+    "moveUnlocks": []
+  },
+  {
+    "id": 867,
+    "dinoSlug": "mortem_rex",
+    "tier": 8,
+    "name": "Enhanced Damage",
+    "description": "+10% Damage",
+    "type": "STAT_BONUS",
+    "statBonuses": [
+      {
+        "stat": "attack",
+        "value": 10.0,
+        "isPercentage": 1
+      }
+    ],
+    "moveUnlocks": []
+  },
+  {
+    "id": 868,
+    "dinoSlug": "mortem_rex",
+    "tier": 9,
+    "name": "Enhanced Health",
+    "description": "+10% Health",
+    "type": "STAT_BONUS",
+    "statBonuses": [
+      {
+        "stat": "health",
+        "value": 10.0,
+        "isPercentage": 1
+      }
+    ],
+    "moveUnlocks": []
   },
   {
     "id": 446,

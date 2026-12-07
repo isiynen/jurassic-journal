@@ -455,9 +455,8 @@ private fun ProfileDropdown(
     onManage: () -> Unit,
 ) {
     var expanded by remember { mutableStateOf(false) }
-    val activeName = profiles.firstOrNull { it.id == activeProfileId }?.name ?: "Profile"
     Box {
-        DropdownAnchor(activeName) { expanded = true }
+        DropdownAnchor("Profiles") { expanded = true }
         DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
             profiles.forEach { profile ->
                 DropdownMenuItem(
